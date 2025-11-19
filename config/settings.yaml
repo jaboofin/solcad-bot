@@ -1,0 +1,23 @@
+symbol: "SOL/CAD"
+kraken_pair: "SOLCAD"   # Kraken pair code
+timeframe: "15m"
+ema_fast: 20
+ema_slow: 50
+rsi_len: 14
+atr_len: 14
+
+# Risk
+risk_per_trade_pct: 4          # 1% per trade
+daily_drawdown_pct: 5.0          # pause new trades if >5% loss on the day
+atr_stop_mult: 1.5
+tp_mult: 2.0
+max_equity_alloc_pct: 50.0       # max % of equity in a single position
+min_cash_buffer_pct: 5.0         # reserve cash buffer
+
+# Mode
+paper_trading: true              # start safe
+poll_seconds: 30                 # data/logic loop interval
+database: "data/trades.db"       # sqlite file
+
+# Dashboard
+equity_start_cad: 100.0          # starting bankroll for PnL calc
